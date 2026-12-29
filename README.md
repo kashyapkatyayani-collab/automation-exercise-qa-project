@@ -43,6 +43,17 @@ mvn test -Dsuite=known-defects.xml
 
 This project was built with Claude AI, which wrote the test code and documents and checked the site's behaviour in a browser.
 
+## Other testing work
+
+This project uses a public demo site. In my job as a QA Engineer at Abould I have worked on more than 15 web and mobile projects for startup clients. One of them is MPRAR, a workforce management platform, where I have tested:
+
+- **BOLT:** checking client requirements on the staging website
+- **Pulse:** the HR platform
+- **TimeWorks:** timesheets and payroll
+- **MPRAR mobile app**
+
+This repository contains no client code, data or bug reports.
+
 ## Author
 
 Dr. Katyayani Kashyap, QA Engineer. [LinkedIn](https://www.linkedin.com/in/dr-katyayani-kashyap-1b543058)
